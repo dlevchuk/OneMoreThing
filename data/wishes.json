@@ -94,5 +94,22 @@
     "image": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/470118/item/goods_69_470118_3x4.jpg?width=600",
     "originalUrl": "https://uniqraine.com.ua/product/ultralehka-kurtka-uniqlo-serii-pufftech-472584-1/",
     "priority": "nice"
+  },
+  {
+    "id": "waveshare-ups-hat-e",
+    "title": "Waveshare UPS HAT (E) для Raspberry Pi 5",
+    "description": "ДБЖ на 5 В / 6 А для Raspberry Pi 5 із моніторингом заряду через I²C. Чотири акумулятори 21700 купуються окремо.",
+    "image": "https://arduino.ua/products_pictures/dpc640/medium_dpc640-1.jpg",
+    "originalUrl": "https://arduino.ua/prod7395-shild-ups-hat-e-dlya-raspberry-pi-345-vikoristovy-421700-li-akymylyatori-vihid-5v-6a",
+    "priority": "want",
+    "monitoring": {
+      "store": "Arduino.ua",
+      "includeFilters": [
+        "#currentPrice"
+      ],
+      "priceRegex": "^\\s*([0-9\\u00a0\\u202f ,.]+)\\s*грн\\b",
+      "currency": "UAH",
+      "decimalSeparator": ","
+    }
   }
 ]
