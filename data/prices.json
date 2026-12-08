@@ -1,7 +1,7 @@
 {
   "bambu-lab-a1-mini": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-08T00:11:05+00:00",
+    "checkedAt": "2026-12-08T12:11:05+00:00",
     "currency": "UAH",
     "price": 12800.0,
     "store": "printforge.store",
@@ -9,7 +9,7 @@
   },
   "baseus-air-car-jump-starter-super-energy-10000mah": {
     "availability": "out_of_stock",
-    "checkedAt": "2026-12-08T00:11:05+00:00",
+    "checkedAt": "2026-12-08T12:11:05+00:00",
     "currency": "UAH",
     "price": 3899.0,
     "store": "miot.ua",
@@ -17,7 +17,7 @@
   },
   "oura-ring-5": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-08T00:11:02+00:00",
+    "checkedAt": "2026-12-08T12:11:02+00:00",
     "currency": "USD",
     "price": 399.0,
     "store": "ouraring.com",
@@ -25,7 +25,7 @@
   },
   "radiomaster-tx15-max-elrs-m2": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-08T00:11:02+00:00",
+    "checkedAt": "2026-12-08T12:11:02+00:00",
     "currency": "UAH",
     "price": 12270.0,
     "store": "fpvmaster.net.ua",
@@ -33,7 +33,7 @@
   },
   "steam-deck-oled": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-08T00:11:07+00:00",
+    "checkedAt": "2026-12-08T12:11:07+00:00",
     "currency": "UAH",
     "price": 52099.0,
     "store": "mta.ua",
@@ -41,7 +41,7 @@
   },
   "ubiquiti-dream-router-5g-max": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-08T00:11:06+00:00",
+    "checkedAt": "2026-12-08T12:11:07+00:00",
     "currency": "EUR",
     "price": 449.0,
     "store": "eu.store.ui.com",
@@ -50,7 +50,7 @@
   },
   "uniqlo-pufftech-parka-navy": {
     "availability": "unknown",
-    "checkedAt": "2026-12-08T00:11:06+00:00",
+    "checkedAt": "2026-12-08T12:11:06+00:00",
     "currency": "UAH",
     "price": 3990.0,
     "store": "UNIQRAINE",
