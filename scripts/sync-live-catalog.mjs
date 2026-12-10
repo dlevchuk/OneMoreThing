@@ -3,10 +3,11 @@
 // must NOT publish the site: it reports `superseded=true` and the workflow skips build/deploy.
 import { appendFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { setTimeout as delay } from 'node:timers/promises';
 
 const AUDIENCE = 'onemorething-catalog-sync';
 
-export async function syncLiveCatalog({ env = process.env, fetcher = fetch, log = console.log } = {}) {
+export async function syncLiveCatalog({ env = process.env, fetcher = fetch, log = console.log, wait = delay } = {}) {
   const base = env.SUPABASE_URL?.trim().replace(/\/$/, '');
   if (!base || !env.ACTIONS_ID_TOKEN_REQUEST_URL || !env.ACTIONS_ID_TOKEN_REQUEST_TOKEN) {
     throw new Error('Catalog sync requires the Supabase URL and a GitHub Actions OIDC job');
@@ -21,9 +22,22 @@ export async function syncLiveCatalog({ env = process.env, fetcher = fetch, log 
   const { value: token } = await identity.json();
   if (typeof token !== 'string' || !token) throw new Error('Missing workflow identity');
   log(`::add-mask::${token}`);
-  const result = await fetcher(`${base}/functions/v1/sync-catalog`, {
-    method: 'POST', headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(60000)
-  });
+  let result;
+  // The same run/commit can safely be reapplied; the server still rejects stale runs.
+  for (const [attempt, backoff] of [0, 2000, 6000].entries()) {
+    if (backoff) await wait(backoff);
+    try {
+      result = await fetcher(`${base}/functions/v1/sync-catalog`, {
+        method: 'POST', headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(60000)
+      });
+    } catch {
+      if (attempt === 2) throw new Error('Catalog synchronization request unavailable; deployment stopped');
+      log('::warning::Catalog synchronization request unavailable; retrying');
+      continue;
+    }
+    if (![502, 503, 504].includes(result.status) || attempt === 2) break;
+    log(`::warning::Catalog synchronization returned HTTP ${result.status}; retrying`);
+  }
 
   let reason = '';
   if (result.status === 409) {
