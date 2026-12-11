@@ -1,7 +1,7 @@
 {
   "bambu-lab-a1-mini": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-11T04:23:27+00:00",
+    "checkedAt": "2026-12-11T16:35:47+00:00",
     "currency": "UAH",
     "price": 12800.0,
     "store": "printforge.store",
@@ -9,7 +9,7 @@
   },
   "baseus-air-car-jump-starter-super-energy-10000mah": {
     "availability": "out_of_stock",
-    "checkedAt": "2026-12-11T04:23:30+00:00",
+    "checkedAt": "2026-12-11T16:35:39+00:00",
     "currency": "UAH",
     "price": 3899.0,
     "store": "miot.ua",
@@ -17,7 +17,7 @@
   },
   "oura-ring-5": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-11T04:23:27+00:00",
+    "checkedAt": "2026-12-11T16:35:39+00:00",
     "currency": "USD",
     "price": 399.0,
     "store": "ouraring.com",
@@ -25,7 +25,7 @@
   },
   "radiomaster-tx15-max-elrs-m2": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-11T04:23:34+00:00",
+    "checkedAt": "2026-12-11T16:35:44+00:00",
     "currency": "UAH",
     "price": 11879.0,
     "store": "fpvmaster.net.ua",
@@ -33,15 +33,15 @@
   },
   "steam-deck-oled": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-11T04:23:31+00:00",
+    "checkedAt": "2026-12-11T16:35:48+00:00",
     "currency": "UAH",
-    "price": 57599.0,
+    "price": 53499.0,
     "store": "mta.ua",
     "url": "https://mta.ua/igrovi-pristavki/870848-igrova-pristavka-valve-steam-deck-oled-512gb-black"
   },
   "ubiquiti-dream-router-5g-max": {
     "availability": "in_stock",
-    "checkedAt": "2026-12-11T04:23:33+00:00",
+    "checkedAt": "2026-12-11T16:35:41+00:00",
     "currency": "EUR",
     "price": 449.0,
     "store": "eu.store.ui.com",
@@ -50,7 +50,7 @@
   },
   "uniqlo-pufftech-parka-navy": {
     "availability": "unknown",
-    "checkedAt": "2026-12-11T04:23:32+00:00",
+    "checkedAt": "2026-12-11T16:35:45+00:00",
     "currency": "UAH",
     "price": 3990.0,
     "store": "UNIQRAINE",
@@ -58,7 +58,7 @@
   },
   "waveshare-ups-hat-e": {
     "availability": "unknown",
-    "checkedAt": "2026-12-11T04:23:32+00:00",
+    "checkedAt": "2026-12-11T16:35:41+00:00",
     "currency": "UAH",
     "price": 1995.0,
     "store": "Arduino.ua",
