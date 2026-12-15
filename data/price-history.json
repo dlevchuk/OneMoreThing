@@ -13,7 +13,7 @@
       "url": "https://printforge.store/3d-printers/bambu-lab-a1-mini/"
     },
     {
-      "checkedAt": "2026-12-15T01:25:14+00:00",
+      "checkedAt": "2026-12-15T15:10:02+00:00",
       "currency": "UAH",
       "price": 12800.0,
       "url": "https://printforge.store/3d-printers/bambu-lab-a1-mini/"
@@ -33,7 +33,7 @@
       "url": "https://miot.ua/avtomobilnoe-pusko-zaryadnoe-ustroystvo-baseus-super-energy-air-car-jump-starter-10000mah-cgnl020101-black-3030379/p42212/"
     },
     {
-      "checkedAt": "2026-12-15T01:25:14+00:00",
+      "checkedAt": "2026-12-15T15:09:54+00:00",
       "currency": "UAH",
       "price": 3899.0,
       "url": "https://miot.ua/avtomobilnoe-pusko-zaryadnoe-ustroystvo-baseus-super-energy-air-car-jump-starter-10000mah-cgnl020101-black-3030379/p42212/"
@@ -91,7 +91,7 @@
       "url": "https://ouraring.com/store/rings/oura-ring-5/black"
     },
     {
-      "checkedAt": "2026-12-15T01:25:10+00:00",
+      "checkedAt": "2026-12-15T15:10:01+00:00",
       "currency": "USD",
       "price": 399.0,
       "url": "https://ouraring.com/store/rings/oura-ring-5/black"
@@ -135,7 +135,7 @@
       "url": "https://fpvmaster.net.ua/ua/p2829558243-radiomaster-tx15-max.html"
     },
     {
-      "checkedAt": "2026-12-15T01:25:15+00:00",
+      "checkedAt": "2026-12-15T15:09:56+00:00",
       "currency": "UAH",
       "price": 11879.0,
       "url": "https://fpvmaster.net.ua/ua/p2829558243-radiomaster-tx15-max.html"
@@ -339,6 +339,12 @@
       "currency": "UAH",
       "price": 53499.0,
       "url": "https://mta.ua/igrovi-pristavki/870848-igrova-pristavka-valve-steam-deck-oled-512gb-black"
+    },
+    {
+      "checkedAt": "2026-12-15T15:09:54+00:00",
+      "currency": "UAH",
+      "price": 54899.0,
+      "url": "https://mta.ua/igrovi-pristavki/870848-igrova-pristavka-valve-steam-deck-oled-512gb-black"
     }
   ],
   "ubiquiti-dream-router-5g-max": [
@@ -364,7 +370,7 @@
       "url": "https://eu.store.ui.com/eu/en/category/cloud-gateways-wifi-integrated/products/udr-5g-max-eu"
     },
     {
-      "checkedAt": "2026-12-15T01:25:16+00:00",
+      "checkedAt": "2026-12-15T15:09:57+00:00",
       "currency": "EUR",
       "price": 449.0,
       "taxIncluded": false,
@@ -397,7 +403,7 @@
       "url": "https://uniqraine.com.ua/product/ultralehka-kurtka-uniqlo-serii-pufftech-472584-1/"
     },
     {
-      "checkedAt": "2026-12-15T01:25:15+00:00",
+      "checkedAt": "2026-12-15T15:09:59+00:00",
       "currency": "UAH",
       "price": 3990.0,
       "url": "https://uniqraine.com.ua/product/ultralehka-kurtka-uniqlo-serii-pufftech-472584-1/"
@@ -411,7 +417,7 @@
       "url": "https://arduino.ua/prod7395-shild-ups-hat-e-dlya-raspberry-pi-345-vikoristovy-421700-li-akymylyatori-vihid-5v-6a"
     },
     {
-      "checkedAt": "2026-12-15T01:25:16+00:00",
+      "checkedAt": "2026-12-15T15:09:57+00:00",
       "currency": "UAH",
       "price": 1995.0,
       "url": "https://arduino.ua/prod7395-shild-ups-hat-e-dlya-raspberry-pi-345-vikoristovy-421700-li-akymylyatori-vihid-5v-6a"
